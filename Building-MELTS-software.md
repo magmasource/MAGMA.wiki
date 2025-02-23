@@ -107,8 +107,8 @@ Usage: Melts Melts-MS Melts-SACNK
 ```
 *Some of these targets are no longer active on this fork or are used only rarely to develop specialied applications.  The more relevant targets are discussed below.*
 
-### Standalone MELTS rhyolite-MELTS (v 1.0.2, 1.1.x, 1.2.x)  and pMELTS (5.6.1) - batch execution, read-write XML files ###
-1. You should be able to build Melts-batch without the PORT3 library installed.
+### Standalone MELTS batch execution, read-write XML files ###
+1. You should be able to build Melts-batch for rhyolite-MELTS (v 1.0.2, 1.1.x, 1.2.x)  and pMELTS (5.6.1) without the PORT3 library installed.
 2. In a terminal window, migrate to the repository directory, and type this command:
 
     ```
@@ -144,7 +144,7 @@ Usage: Melts Melts-MS Melts-SACNK
 
     See the page on running Melts-batch for details on how to change the MELTS/pMELTS model from the compiled default using the XML input file and note that this only works here or on the MAGMA branch of **[xMELTS](https://gitlab.com/ENKI-portal/xMELTS)**.
 
-### Building command-line auxillary and testing programs ###
+### Command-line auxillary and testing programs ###
 You can build command-line executables for testing various aspects of the MELTS software library by executing this command:
 
 ```
@@ -154,7 +154,7 @@ where * refers to one of the targets listed above.  In particular, the make targ
 
 The somewhat mysteriously named make targets **Kevin**,  **KevinSolid**, **Marc**, and **cpx-olv-rhm** create executables for standalone command-line geothermometers and oxybarometers.  Consult the source code in the subdirectory `./source` for more information.
 
-### Building statically and dynamically linked libraries that encapsulate the MELTS CT engine ###
+### Statically and dynamically linked libraries that encapsulate the MELTS CT engine ###
 This command builds a runtime statically linked library of phase properties and MELTS engine functions:
 
 ```
