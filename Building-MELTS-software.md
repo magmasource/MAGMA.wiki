@@ -1,16 +1,16 @@
-### Building the software (MacOS, Linux or Windows) ###
+## Building MELTS software (MacOS, Linux or Windows) ##
 
 This page is adapted from the README on GitLab but focuses on the following build targets:
 
 - Command-line auxillary and testing programs (Melts-batch)
 - Static and dynamic libraries encapsulating the MELTS CT engine (same as included in easyMelts)
 
-### Cloning the repository and populating the submodules ###
+## Cloning the repository and populating the submodules ##
 The default **main** branch of the respository tracks the stable public releases of MELTS software. The **mcs-develop** branch tracks the latest development code and may contain unpublished features.  You can fork either branch when you clone the repository. Make sure to follow *GitFlow* protocols and to fork feature and extension branches only from the **mcs-develop** branch.
 
 When you clone the repository, the **main** branch is tracked by default. Unlike the original **[xMELTS](https://gitlab.com/ENKI-portal/xMELTS)** workflow, this fork does not require population of the port3 submodules (i.e., subrepositories), as those were only required to perform the build procedures for the standalone GUI.
 
-### Prerequisites ###
+## Prerequisites ##
 
 To build the command line (Melts-batch) version of MELTS on MacOS, Linux or native Windows, you need only the C compiler. You should not need a FORTRAN compiler.
 
@@ -31,7 +31,7 @@ To build the command line (Melts-batch) version of MELTS on MacOS, Linux or nati
     - (MacOS) In Finder go to the Utilities folder and open Terminal.app. It is a good idea to keep the Terminal program in the dock.
     - (Windows) Open the MSYS2 MSYS terminal (a.k.a. Rtools43 Bash) or go to Tools->Terminal->New Terminal within [Rstudio](https://posit.co/download/rstudio-desktop/).
 
-**Install the command line (Melts-batch) build requisites:**
+### Install the command line (Melts-batch) build requisites: ###
 
 1. Ensure that a C compiler is available on your system.
 1. Install `libxml2` developer files, if they are not already installed.
@@ -40,6 +40,8 @@ To build the command line (Melts-batch) version of MELTS on MacOS, Linux or nati
     - (Windows) If you installed Rtools 4.3 then libxml2 is included by default, but in the standalone MSYS2 installation.
         - If you have a standalone MSYS2 installation: open the MSYS2 MSYS terminal and type the command `pacman -S libxml2`
         - Alternatively, you can get all the pre-built libraries that are bundled with Rtools 4.3 [here](https://cran.r-project.org/bin/windows/Rtools/rtools43/files) and add them to your MSYS2 installation (see [here](https://cran.r-project.org/bin/windows/Rtools/rtools43/rtools.html) for more details).
+
+## Building the software (MacOS, Linux or Windows) ##
 
 ### Makefile configuration ###
 
@@ -105,7 +107,7 @@ Usage: Melts Melts-MS Melts-SACNK
 ```
 *Some of these targets are no longer active on this fork or are used only rarely to develop specialied applications.  The more relevant targets are discussed below.*
 
-#### Standalone MELTS rhyolite-MELTS (v 1.0.2, 1.1.x, 1.2.x)  and pMELTS (5.6.1) - batch execution, read-write XML files ####
+### Standalone MELTS rhyolite-MELTS (v 1.0.2, 1.1.x, 1.2.x)  and pMELTS (5.6.1) - batch execution, read-write XML files ###
 1. You should be able to build Melts-batch without the PORT3 library installed.
 2. In a terminal window, migrate to the repository directory, and type this command:
 
@@ -151,7 +153,8 @@ make Test_*
 where * refers to one of the targets listed above.  In particular, the make targets **Test_a-x_relations**, **Test_liquid**, and **Test_gibbs** create executables for testing new implementations or corrections to solid and fluid solution thermodynamic modules, liquid solution properties, and standard state thermodynamic property routines.
 
 The somewhat mysteriously named make targets **Kevin**,  **KevinSolid**, **Marc**, and **cpx-olv-rhm** create executables for standalone command-line geothermometers and oxybarometers.  Consult the source code in the subdirectory `./source` for more information.
-### Building statically and dynamically linked libraries that encapsulate the MELTS CT engine
+
+### Building statically and dynamically linked libraries that encapsulate the MELTS CT engine ###
 This command builds a runtime statically linked library of phase properties and MELTS engine functions:
 
 ```
