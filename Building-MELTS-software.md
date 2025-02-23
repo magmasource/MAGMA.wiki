@@ -47,24 +47,24 @@ To build the command line (Melts-batch) version of MELTS on MacOS, Linux or nati
 
 You can build many of the build targets for MELTS and its auxillary and testing programs on MacOS using the Xcode Integrated Development Environment (IDE) (see the **[xMELTS](https://gitlab.com/ENKI-portal/xMELTS)** READMEs). However, the executables and libraries described here must be built using traditional UNIX makefile-based build procedures.
 
-The file `Makefile.Linux`, `Makefile.MacOS`, `Makefile.Windows`, and `Makefile.Rtools` files are master makefiles that each include a *common* makefile, `Makefile.common`. The script in `Makefile.common` is appropriate for use on both Linux and MacOS, and Windows with MSYS2.
+The file `Makefile.Linux`, `Makefile.MacOS`, `Makefile.Windows`, and `Makefile.Multiarch` files (located in the `Makefiles` directory) are master makefiles that each include a *common* makefile, `Makefile.common`. The script in `Makefile.common` is appropriate for use on both Linux and MacOS, and Windows with MSYS2.
 
 - (Linux) If building targets in the MELTS software package on Linux, edit the `Makefile.Linux` file as appropriate for your system configuration. If you do not have clang installed then you will need to replace `clang` with `gcc` and `clang++` with `g++`. In a terminal window generate a soft link with this command:
 
     ```
-    ln -s ./Makefile.Linux Makefile
+    ln -s ./Makefiles/Makefile.Linux Makefile
     ```
   There is also a debug Makefile for Linux `Makefile.debug`. You can invoke this rather than the standard Linux Makefile by replacing `make` with `make -f Makefile.debug` in the following secions. `Makefile.debug` defaults to using clang but you can switch to GCC on the fly by adding `USEGCC=true` to the end of the command line `make` command line.
 
 - (MacOS) If building targets in the MELTS software package on MacOS, edit the file `Makefile.MacOS` to update the deployment target as appropriate for your system configuration, and in a terminal window generate a soft link with this command:
 
     ```
-    ln -s ./Makefile.MacOS Makefile
+    ln -s ./Makefiles/Makefile.MacOS Makefile
     ```
 - (Windows) If building targets in the MELTS software package on Windows / MSYS2, edit the file `Makefile.Windows` as appropriate for your system configuration. The default `ROOTDIR` is suitable for use from Rtools but for standalone MSYS2 you will need to change this to `mingw64`. From Rtools you need to use GCC, but for a standalone MSYS2 installation you can optionally replace `gcc` with `clang` and `g++` with `clang++`. In a terminal window generate a soft link with this command:
 
     ```
-    ln -s ./Makefile.Windows Makefile
+    ln -s ./Makefiles/Makefile.Windows Makefile
     ```
 *NOTE: Typing the command* `make` *within the MELTS directory with no argument produces a list of possible build targets:*
 
