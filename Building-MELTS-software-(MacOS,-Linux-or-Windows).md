@@ -1,4 +1,4 @@
-## Building the software (MacOS, Linux or Windows) ##
+### Building the software (MacOS, Linux or Windows) ###
 
 This page is adapted from the README on GitLab but focuses on the following build targets:
 
