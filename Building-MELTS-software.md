@@ -137,9 +137,9 @@ Usage: Melts Melts-MS Melts-SACNK
 4. You can build default rhyolite-MELTS versions 1.0.2, 1.1.0, and 1.2.0, respectively, using:
 
     ```
-    make Melts-batch -DV102
-    make Melts-batch -DV110
-    make Melts-batch -DV120
+    make Melts-batch "VERSION=-DV102"
+    make Melts-batch "VERSION=-DV110"
+    make Melts-batch "VERSION=-DV120"
     ```
 
     See the page on running Melts-batch for details on how to change the MELTS/pMELTS model from the compiled default using the XML input file and note that this only works here or on the MAGMA branch of **[xMELTS](https://gitlab.com/ENKI-portal/xMELTS)**.
