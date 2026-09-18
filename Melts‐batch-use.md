@@ -20,7 +20,7 @@ Usage:
 - First usage takes a standard MELTS input file as input on the command line and processes it using the default compiled MELTS version (usually 1.0.2), placing output files in the current directory.
     - By default, this processing is a find liquidus step followed by an equilibrate step.
     - For the MAGMA repo it is possible to compile in Debug mode for which the optional `inputCommand` argument can be set to `liquidus`, `wetliquidus`, or `equilibrate`.
-- Second usage processes a MELTS input file formatted using the standard MELTS input XML schema (contained in schema definition file [MELTSinput.xsd](https://github.com/magmasource/blob/MAGMA/main/MELTSinput.xsd)) and processes it using the MELTS/pMELTS version specified in that file, placing output files in the current directory.
+- Second usage processes a MELTS input file formatted using the standard MELTS input XML schema (contained in schema definition file [MELTSinput.xsd](https://github.com/magmasource/MAGMA/blob/main/MELTSinput.xsd)) and processes it using the MELTS/pMELTS version specified in that file, placing output files in the current directory.
     - The output file ending `*-out.xml` will contain output for the last step in the calculation sequence. For the MAGMA repo version another file is produced ending `*-sequence.xml` which contains output for all steps, similar to the MELTS web services output (see below).
     - Note that changing MELTS/pMELTS model from the compiled default using the XML input file only works for the MAGMA version.
     - For the MAGMA repo there is also an optional Debug mode in which an `input.txt` file containing a list of `input.xml` files can be specified.
