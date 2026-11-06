@@ -129,7 +129,7 @@ Usage: Melts Melts-MS Melts-SACNK
     ```
     - 
     
-3. Here (and on the MAGMA branch of **[xMELTS](https://gitlab.com/ENKI-portal/xMELTS)**) the `Melts-batch` executable will be for the pMELTS model by default (on the master/develop branches it will be rhyolite-MELTS 1.0.2 by default; the prebuilt executables in MCS-Melts-batch and Linux-Melts-batch are also rhyolite-MELTS 1.0.2. unless otherwise labeled). You may want to rename the file, e.g:
+3. Here (and on the MAGMA branch of **[xMELTS](https://gitlab.com/ENKI-portal/xMELTS)**) the `Melts-batch` executable will be for the pMELTS model by default (on the master/develop branches it will be rhyolite-MELTS 1.0.2 by default; the prebuilt executables under Releases are also rhyolite-MELTS 1.0.2 by default, unless otherwise labeled). You may want to rename the file, e.g:
 
     ```
     mv Melts-batch Melts-batch-pMELTS-v5.6.1
